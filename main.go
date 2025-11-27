@@ -8,6 +8,10 @@ import (
 )
 
 func main() {
+	if len(os.Args) < 2 {
+		fmt.Println("Usage: daodao-encoder <command>")
+		os.Exit(1)
+	}
 	command := os.Args[1]
 	switch command {
 	case "encode-wrapped-migrate-msg":
